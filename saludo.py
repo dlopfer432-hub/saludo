@@ -6,6 +6,7 @@ def despedir(nombre):
 
 if __name__ == "__main__":
     nombre=input("Ingresa tu nombre: ")
-    print(saludar(nombre))
     print(despedir(nombre))
+    print(saludar(nombre))
+
 
